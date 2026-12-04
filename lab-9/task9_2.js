@@ -16,5 +16,5 @@ case averageGrade <= 100:
 console.log("Відмінно");
 break;  
 default:
-console.log("Ошибка");
+console.log("Помилка");
 }
