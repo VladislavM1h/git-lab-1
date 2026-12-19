@@ -4,12 +4,12 @@ class Character {
   constructor(name, health, attack) {
     this.name = name;
     this.#health = health;
-    this.attack = attack;
+    this.attackPower = attack;
   }
 
   attack(target) {
     console.log(this.name + " атакує " + target.name + "!");
-    target.takeDamage(this.attack);
+    target.takeDamage(this.attackPower);
   }
 
   takeDamage(damage) {
@@ -52,7 +52,6 @@ player.showStatus();
 monster.showStatus();
 
 let round = 1;
-
 while (player.isAlive() && monster.isAlive()) {
   console.log("=== Раунд " + round + " ===");
   player.attack(monster);
